@@ -25,8 +25,9 @@ const AboutSection = () => (
       {/* Glass Card Content */}
       <div className="glass-card rounded-3xl p-8 md:p-12 text-left md:text-center">
         <p className="text-lg leading-relaxed text-muted-foreground">
-          I am a Computer Engineering graduate from the University of
-          Peradeniya and a Software Engineering Intern at Pearson, where I work
+          I have completed my BSc Eng in Computer Engineering at the University
+          of Peradeniya (final results pending) and am a Software Engineering
+          Intern at Pearson, where I work
           in a distributed agile team on the platform that connects learning
           management systems such as Canvas, Blackboard and Moodle to Pearson's
           learning tools. My work there covers framework migrations, fault

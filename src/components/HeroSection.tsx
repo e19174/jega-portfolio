@@ -38,7 +38,7 @@ const HeroSection = () => {
           </h1>
 
           <p className="mb-6 text-xl font-semibold text-secondary">
-            Software Engineering Intern at Pearson · Computer Engineering Graduate
+            Software Engineering Intern at Pearson · BSc Eng Computer Engineering
           </p>
 
           <p className="mb-10 max-w-xl text-lg text-muted-foreground">
