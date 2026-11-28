@@ -1,10 +1,10 @@
 import { Mail, Phone, Linkedin, Github } from "lucide-react";
 
 const contacts = [
-  { icon: Mail, label: "e19174@eng.pdn.ac.lk", href: "mailto:e19174@eng.pdn.ac.lk" },
-  { icon: Phone, label: "0766290193", href: "tel:0766290193" },
-  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/JegatheesanShanthakumar" },
-  { icon: Github, label: "GitHub", href: "https://github.com/Jegatheesan" },
+  { icon: Mail, label: "shanthakumarjegatheesan@gmail.com", href: "mailto:shanthakumarjegatheesan@gmail.com" },
+  { icon: Phone, label: "+94 76 629 0193", href: "tel:+94766290193" },
+  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/jegatheesan-shanthakumar-268728250" },
+  { icon: Github, label: "GitHub", href: "https://github.com/e19174" },
 ];
 
 const ContactSection = () => (

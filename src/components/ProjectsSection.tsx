@@ -2,12 +2,20 @@ import { ExternalLink, Github } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
-const projects = [
+type Project = {
+  title: string;
+  badge?: string;
+  description: string;
+  tags: string[];
+  links: { label: string; url: string; icon: typeof Github }[];
+};
+
+const projects: Project[] = [
   {
     title: "Green House Automation",
     description:
-      "IoT-based smart greenhouse system using ESP32 and multiple sensors to automate irrigation and environmental control. Provides real-time monitoring, analytics, and remote device control through cloud integration.",
-    tags: ["ESP32", "IoT", "Cloud", "React"],
+      "IoT smart greenhouse with ESP32 nodes, DHT22, soil-moisture and NPK sensors, and actuators for automated irrigation. A React Native app and Spring Boot backend provide real-time monitoring over WebSockets, daily sensor analytics, push notifications and remote device control, with devices connected to AWS IoT Core over MQTT.",
+    tags: ["React Native", "React", "TypeScript", "Spring Boot", "MySQL", "AWS IoT Core", "MQTT", "ESP32"],
     links: [
       { label: "Website", url: "https://cepdnaclk.github.io/e20-3yp-Green-House-Automation/", icon: ExternalLink },
       { label: "GitHub", url: "https://github.com/cepdnaclk/e20-3yp-Green-House-Automation", icon: Github },
@@ -16,8 +24,8 @@ const projects = [
   {
     title: "MIS for Non-Academic Establishment Division",
     description:
-      "Web-based Management Information System developed to digitize and streamline non-academic staff administration processes.",
-    tags: ["React", "Spring Boot", "MySQL"],
+      "Web-based Management Information System that digitises non-academic staff administration at the University of Peradeniya: staff registration with email verification, a department-wise staff directory, leave applications, and transfer and substitute requests with a manager/admin approval workflow.",
+    tags: ["React", "Spring Boot", "Spring Security", "JWT", "MySQL", "Docker"],
     links: [
       { label: "Frontend", url: "https://github.com/e19174/Non-academic-staff", icon: Github },
       { label: "Backend", url: "https://github.com/e19174/Non-academic-staff-BackEnd", icon: Github },
@@ -26,24 +34,10 @@ const projects = [
   {
     title: "Sign Language Recognition System",
     description:
-      "Machine learning system developed to recognize and interpret static and dynamic sign language gestures using deep learning models.",
-    tags: ["Python", "TensorFlow", "CNN", "Deep Learning"],
+      "Recognises 26 static ASL letters with an SVM on MediaPipe hand landmarks and 14 dynamic word gestures with a stacked LSTM on pose and hand keypoint sequences (~92% validation accuracy), served through a Flask API to a React web app that streams webcam frames.",
+    tags: ["Python", "TensorFlow", "scikit-learn", "MediaPipe", "OpenCV", "Flask", "React"],
     links: [
       { label: "GitHub", url: "https://github.com/e19174/Sign-Language-Recognition", icon: Github },
-    ],
-  },
-  {
-    title: "Hierarchical Hybrid Intrusion Detection System",
-    badge: "Research – Ongoing",
-    description:
-      "Research project focused on designing a multi-stage intrusion detection system integrating network-layer and application-layer analysis to detect zero-day and unknown cyber attacks.",
-    tags: ["Machine Learning", "Network Security", "Research"],
-    links: [
-      {
-        label: "GitHub",
-        url: "https://github.com/cepdnaclk/e20-4yp-A-Hierarchical-Hybrid-Framework-for-Intrusion-Detection-in-Network-and-Application-Layers",
-        icon: Github,
-      },
     ],
   },
 ];

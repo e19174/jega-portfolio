@@ -25,18 +25,20 @@ const AboutSection = () => (
       {/* Glass Card Content */}
       <div className="glass-card rounded-3xl p-8 md:p-12 text-left md:text-center">
         <p className="text-lg leading-relaxed text-muted-foreground">
-          I am a Computer Engineering undergraduate at the University of
-          Peradeniya with a strong foundation in full-stack web development,
-          cloud computing, IoT, and machine learning. I have built end-to-end
-          systems ranging from smart greenhouse automation with ESP32 sensors
-          to management information systems using Spring Boot and React.
+          I am a Computer Engineering graduate from the University of
+          Peradeniya and a Software Engineering Intern at Pearson, where I work
+          in a distributed agile team on the platform that connects learning
+          management systems such as Canvas, Blackboard and Moodle to Pearson's
+          learning tools. My work there covers framework migrations, fault
+          tolerance, unit testing, CI/CD deployments and incident analysis.
         </p>
 
         <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-          My research interests include network security and intrusion
-          detection. I thrive on solving complex problems and am actively
-          seeking opportunities to contribute to real-world engineering
-          projects and software teams.
+          Outside work I have built real-time web apps, an IoT greenhouse system
+          and a management information system, and for my final-year research I
+          built the live attack testbed for a machine-learning intrusion
+          detection system. I care about clean, well-tested code and software
+          that stays reliable and secure in production.
         </p>
       </div>
     </div>

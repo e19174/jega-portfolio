@@ -5,6 +5,8 @@ import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/s
 
 const links = [
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
+  { label: "Research", href: "#research" },
   { label: "Education", href: "#education" },
   { label: "Tech Stack", href: "#techstack" },
   { label: "Projects", href: "#projects" },

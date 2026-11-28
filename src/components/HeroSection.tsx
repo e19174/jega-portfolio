@@ -38,13 +38,13 @@ const HeroSection = () => {
           </h1>
 
           <p className="mb-6 text-xl font-semibold text-secondary">
-            Computer Engineering Undergraduate
+            Software Engineering Intern at Pearson · Computer Engineering Graduate
           </p>
 
           <p className="mb-10 max-w-xl text-lg text-muted-foreground">
-            Passionate computer engineering undergraduate with hands-on experience
-            in full-stack development, IoT systems, machine learning, and cloud
-            technologies. Focused on building scalable, real-world software systems.
+            I modernise and test enterprise Java microservices used by institutions
+            worldwide, and build end-to-end applications across backend, real-time
+            web and mobile, with a strong interest in security.
           </p>
 
           <Button

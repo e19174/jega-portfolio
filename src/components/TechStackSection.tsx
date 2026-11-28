@@ -4,17 +4,10 @@ const categories = [
     items: [
       { name: "Java", icon: "devicon-java-plain" },
       { name: "Python", icon: "devicon-python-plain" },
-      { name: "C", icon: "devicon-c-plain" },
       { name: "JavaScript", icon: "devicon-javascript-plain" },
-    ],
-  },
-  {
-    title: "Frontend",
-    items: [
-      { name: "React", icon: "devicon-react-original" },
-      { name: "React Native", icon: "devicon-react-original" },
-      { name: "HTML5", icon: "devicon-html5-plain" },
-      { name: "CSS", icon: "devicon-css3-plain" },
+      { name: "TypeScript", icon: "devicon-typescript-plain" },
+      { name: "C", icon: "devicon-c-plain" },
+      { name: "SQL", icon: null },
     ],
   },
   {
@@ -23,6 +16,18 @@ const categories = [
       { name: "Spring Boot", icon: "devicon-spring-plain" },
       { name: "Flask", icon: "devicon-flask-original" },
       { name: "REST APIs", icon: null },
+      { name: "WebSocket", icon: null },
+      { name: "Microservices", icon: null },
+      { name: "Resilience4j", icon: null },
+    ],
+  },
+  {
+    title: "Frontend & Mobile",
+    items: [
+      { name: "React", icon: "devicon-react-original" },
+      { name: "React Native", icon: "devicon-react-original" },
+      { name: "HTML5", icon: "devicon-html5-plain" },
+      { name: "CSS", icon: "devicon-css3-plain" },
     ],
   },
   {
@@ -37,22 +42,42 @@ const categories = [
     items: [
       { name: "AWS", icon: "devicon-amazonwebservices-plain-wordmark" },
       { name: "Docker", icon: "devicon-docker-plain" },
+      { name: "GitLab CI/CD", icon: "devicon-gitlab-plain" },
       { name: "Git", icon: "devicon-git-plain" },
+      { name: "Maven", icon: "devicon-maven-plain" },
+    ],
+  },
+  {
+    title: "Testing & Quality",
+    items: [
+      { name: "JUnit 5", icon: "devicon-junit-plain" },
+      { name: "Mockito", icon: null },
+      { name: "JaCoCo", icon: null },
+      { name: "Snyk", icon: null },
+      { name: "SonarQube", icon: null },
     ],
   },
   {
     title: "Machine Learning",
     items: [
       { name: "TensorFlow", icon: "devicon-tensorflow-original" },
+      { name: "PyTorch", icon: "devicon-pytorch-original" },
       { name: "Scikit-learn", icon: "devicon-scikitlearn-plain" },
-      { name: "CNN", icon: null },
-      { name: "RNN", icon: null },
-      { name: "LSTM", icon: null },
+      { name: "Pandas", icon: "devicon-pandas-plain" },
+      { name: "NumPy", icon: "devicon-numpy-plain" },
+      { name: "OpenCV", icon: "devicon-opencv-plain" },
     ],
   },
   {
-    title: "Embedded Systems",
-    items: [{ name: "ESP32", icon: null }],
+    title: "Security, IoT & Protocols",
+    items: [
+      { name: "Wireshark", icon: null },
+      { name: "CICFlowMeter", icon: null },
+      { name: "LTI 1.3", icon: null },
+      { name: "OAuth 2.0", icon: null },
+      { name: "MQTT", icon: null },
+      { name: "ESP32", icon: null },
+    ],
   },
   {
     title: "Development Tools",
@@ -61,6 +86,7 @@ const categories = [
       { name: "VS Code", icon: "devicon-vscode-plain" },
       { name: "Postman", icon: "devicon-postman-plain" },
       { name: "Jira", icon: "devicon-jira-plain" },
+      { name: "Confluence", icon: "devicon-confluence-plain" },
     ],
   },
 ];

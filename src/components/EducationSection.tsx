@@ -4,7 +4,7 @@ const education = [
   {
     institution: "University of Peradeniya",
     degree: "BSc Eng (Hons), Computer Engineering",
-    period: "Feb 2021 – Present",
+    period: "Feb 2021 – Oct 2026",
   },
   {
     institution: "Nelliady Central College",
