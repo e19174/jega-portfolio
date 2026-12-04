@@ -1,4 +1,4 @@
-import { FlaskConical, Github, ExternalLink } from "lucide-react";
+import { FlaskConical, Github, ExternalLink, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const research = {
@@ -15,6 +15,11 @@ const research = {
     "Led the real-time testbed and live evaluation; contributed to the literature review, data preparation and feature selection.",
   tags: ["Python", "pandas", "scikit-learn", "XGBoost", "LightGBM", "Wireshark", "CICFlowMeter", "SQLMap", "Hydra"],
   links: [
+    {
+      label: "Paper",
+      url: `${import.meta.env.BASE_URL}Final_Report_Group13.pdf`,
+      icon: FileText,
+    },
     {
       label: "GitHub",
       url: "https://github.com/cepdnaclk/e20-4yp-A-Hierarchical-Hybrid-Framework-for-Intrusion-Detection-in-Network-and-Application-Layers",

@@ -3,7 +3,7 @@ import { GraduationCap } from "lucide-react";
 const education = [
   {
     institution: "University of Peradeniya",
-    degree: "BSc Eng (Hons), Computer Engineering · Degree completed, final results pending",
+    degree: "BSc Eng (Hons), Computer Engineering · Final semester results pending",
     period: "Mar 2021 – Oct 2026",
   },
   {
