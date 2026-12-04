@@ -22,7 +22,7 @@ const research = {
     },
     {
       label: "Project Page",
-      url: "https://cepdnaclk.github.io/e20-4yp-Hierarchical-Hybrid-Framework-for-Intrusion-Detection",
+      url: "https://cepdnaclk.github.io/e20-4yp-A-Hierarchical-Hybrid-Framework-for-Intrusion-Detection-in-Network-and-Application-Layers/",
       icon: ExternalLink,
     },
   ],
