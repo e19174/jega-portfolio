@@ -24,12 +24,7 @@ const research = {
       label: "GitHub",
       url: "https://github.com/cepdnaclk/e20-4yp-A-Hierarchical-Hybrid-Framework-for-Intrusion-Detection-in-Network-and-Application-Layers",
       icon: Github,
-    },
-    {
-      label: "Project Page",
-      url: "https://cepdnaclk.github.io/e20-4yp-A-Hierarchical-Hybrid-Framework-for-Intrusion-Detection-in-Network-and-Application-Layers/",
-      icon: ExternalLink,
-    },
+    }
   ],
 };
 
